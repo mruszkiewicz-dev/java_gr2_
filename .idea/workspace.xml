@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="a64ee60a-aef7-4c6b-becd-3184941e3395" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/Menu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Pokoj.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/StatusPokoju.java" afterDir="false" />
+    <list default="true" id="a64ee60a-aef7-4c6b-becd-3184941e3395" name="Changes" comment="add menu, pokoj and scanner meth">
+      <change afterPath="$PROJECT_DIR$/src/Hotel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HotelException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/MenuPokojow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PokojCenaComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PokojPremium.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PokojStandard.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Pokoj.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Pokoj.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -93,6 +97,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add menu, pokoj and scanner meth" />
+    <option name="LAST_COMMIT_MESSAGE" value="add menu, pokoj and scanner meth" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

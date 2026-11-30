@@ -4,6 +4,8 @@ public class Menu {
     private int wybor;
 
     private Scanner scanner = new Scanner(System.in);
+    private Hotel system = new Hotel();
+    private MenuPokojow menuPokojow = new MenuPokojow(scanner, system);
 
     public void uruchom() {
         do {
@@ -34,7 +36,13 @@ public class Menu {
             }
         } while (wybor != 4);
     }
-    private void nowaRezerwacja()
-    private void zarzadzajRezerwacjami()
-    private void zarzadzajPokojami()
+    private void nowaRezerwacja(){
+        System.out.println("TODO");
+    }
+    private void zarzadzajRezerwacjami(){
+        System.out.println("TODO");
+    }
+    private void zarzadzajPokojami(){
+        menuPokojow.uruchom();
+    }
 }
