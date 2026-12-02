@@ -56,7 +56,18 @@ public class MenuRezerwacji implements ObslugaMenu{
     }
 
     private void wyswietlWszystkieRezerwacje(){
+        Rezerwacja[] lista = system.pobierzWszystkieRezerwacje();
 
+        if(lista.length == 0)
+        {
+            System.out.println("Brak rezerwacji");
+            return;
+        }
+
+        System.out.println("=== WSZYSTKIE REZERWACJE (łącznie: " + Rezerwacja.getLicznikRezerwacji() + ") ===");
+        for (int i = 0; i < lista.length; i++) {
+            System.out.println(lista[i]);
+        }
     }
 
     private void filtrujPoNazwisku(){

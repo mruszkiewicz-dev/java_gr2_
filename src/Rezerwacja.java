@@ -27,7 +27,7 @@ public class Rezerwacja {
         this.osoba = osoba;
         this.pakiet = pakiet;
         this.platnosc = platnosc;
-       // przeliczCene();
+        this.cenaCalkowita = obliczCene(pokoj, dataOd, dataDo, liczbaOsob, osoba, pakiet);
     }
 
     public int getId() {return id;}
@@ -52,6 +52,33 @@ public class Rezerwacja {
         }
 
         return liczbaNocy;
+    }
+
+    public static double obliczDoplatePakietu(Pakiet pakiet)
+    {
+        if(pakiet == Pakiet.ZE_SNIADANIEM)
+            return 50;
+        else if(pakiet == Pakiet.ALL_INCLUSIVE)
+            return 150;
+        else
+            return 0;
+    }
+
+    public static double obliczCene(Pokoj pokoj, LocalDate dataOd, LocalDate dataDo, int liczbaOsob, Gosc osoba, Pakiet pakiet)
+    {
+        int noce = obliczLiczbeNocy(dataOd, dataDo);
+        double doplata = obliczDoplatePakietu(pakiet);
+        double kwota = noce * ((pokoj.getCenaZaNoc() + doplata) * liczbaOsob);
+        return kwota - (kwota * osoba.getZnizka());
+    }
+
+    @Override
+    public String toString() {
+        return "ID: " + id +
+                " | Gość: " + osoba.getImie() + " " + osoba.getNazwisko() +
+                " | Pokój: " + pokoj.getNumer() +
+                " | " + dataOd + " - " + dataDo +
+                " | Cena: " + cenaCalkowita + " zł";
     }
 }
 
