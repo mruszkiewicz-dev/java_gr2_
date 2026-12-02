@@ -35,7 +35,7 @@ public class Menu {
         } while (wybor != 3);
     }
     private void zarzadzajRezerwacjami(){
-        MenuRezerwacji.uruchom();
+        //MenuRezerwacji.uruchom();
     }
     private void zarzadzajPokojami(){
         menuPokojow.uruchom();
