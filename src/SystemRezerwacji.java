@@ -39,4 +39,23 @@ public class SystemRezerwacji {
         }
         return wynik;
     }
+
+    public Rezerwacja[] filtrujPoNazwisku(String nazwisko) {
+        int liczba = 0;
+        for (int i = 0; i < rezerwacje.length; i++) {
+            if (rezerwacje[i] != null && rezerwacje[i].getOsoba().getNazwisko().compareToIgnoreCase(nazwisko) == 0)
+                liczba++;
+        }
+
+        Rezerwacja[] wynik = new Rezerwacja[liczba];
+
+        int indeks = 0;
+        for (int i = 0; i < rezerwacje.length; i++) {
+            if (rezerwacje[i] != null && rezerwacje[i].getOsoba().getNazwisko().compareToIgnoreCase(nazwisko) == 0) {
+                wynik[indeks] = rezerwacje[i];
+                indeks++;
+            }
+        }
+        return wynik;
+    }
 }

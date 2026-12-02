@@ -55,6 +55,17 @@ public class MenuRezerwacji implements ObslugaMenu{
         }
     }
 
+    private void wypiszListeRezerwacji(Rezerwacja[] lista)
+    {
+        if (lista.length == 0) {
+            System.out.println("Brak rezerwacji");
+            return;
+        }
+        for (int i = 0; i < lista.length; i++) {
+            System.out.println(lista[i]);
+        }
+    }
+
     private void wyswietlWszystkieRezerwacje(){
         Rezerwacja[] lista = system.pobierzWszystkieRezerwacje();
 
@@ -65,13 +76,38 @@ public class MenuRezerwacji implements ObslugaMenu{
         }
 
         System.out.println("=== WSZYSTKIE REZERWACJE (łącznie: " + Rezerwacja.getLicznikRezerwacji() + ") ===");
-        for (int i = 0; i < lista.length; i++) {
-            System.out.println(lista[i]);
-        }
+        wypiszListeRezerwacji(lista);
+
+        int wybor;
+
+        do{
+            System.out.println(
+                            "\n1. Filtruj po nazwisku goscia\n" +
+                            "2. Filtruj po dacie (zameldowania / pobytu)\n" +
+                            "3. Pokaz ponownie pelna liste\n" +
+                            "0. Powrot do menu zarzadzania rezerwacjami");
+
+            wybor = wczytajLiczbe("Wybierz opcje:", 0, 3);
+
+            if(wybor == 1)
+                filtrujPoNazwisku();
+
+            else if(wybor == 2)
+                filtrujPoDacie();
+
+            else if(wybor == 3)
+                wyswietlWszystkieRezerwacje();
+
+            else
+                System.out.println("Powrót do menu zarządzania rezerwacjami");
+
+        }while(wybor != 0);
     }
 
     private void filtrujPoNazwisku(){
-
+        System.out.print("Podaj nazwisko gościa: ");
+        String nazwisko = scanner.nextLine();
+        wypiszListeRezerwacji(system.filtrujPoNazwisku(nazwisko));
     }
 
     private void filtrujPoDacie(){

@@ -12,7 +12,7 @@ public class Menu {
     public void uruchom() {
         do {
             try {
-                System.out.println(
+                System.out.print(
                         "=== SYSTEM REZERWACJI HOTELOWYCH ===\n" +
                         "1. Zarządzanie rezerwacjami\n" +
                         "2. Zarządzanie pokojami\n" +
