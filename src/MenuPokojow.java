@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class MenuPokojow {
+public class MenuPokojow implements ObslugaMenu{
 
     private Scanner scanner;
     private Hotel system;
@@ -11,6 +11,7 @@ public class MenuPokojow {
 
     }
 
+    @Override
     public void uruchom() {
 
         int wybor;

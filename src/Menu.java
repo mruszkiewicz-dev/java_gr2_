@@ -7,40 +7,35 @@ public class Menu {
     private Hotel system = new Hotel();
     private MenuPokojow menuPokojow = new MenuPokojow(scanner, system);
 
+
     public void uruchom() {
         do {
             try {
                 System.out.println("" +
                         "=== SYSTEM REZERWACJI HOTELOWYCH ===\n" +
-                        "1. Nowa rezerwacja\n" +
-                        "2. Zarządzanie rezerwacjami\n" +
-                        "3. Zarządzanie pokojami\n" +
-                        "4. Wyjście z programu\n" +
+                        "1. Zarządzanie rezerwacjami\n" +
+                        "2. Zarządzanie pokojami\n" +
+                        "3. Wyjście z programu\n" +
                         "Wybierz opcję:");
                 wybor = scanner.nextInt();
                 if (wybor == 1) {
-                    nowaRezerwacja();
-                } else if (wybor == 2) {
                     zarzadzajRezerwacjami();
-                } else if (wybor == 3) {
+                } else if (wybor == 2) {
                     zarzadzajPokojami();
-                } else if (wybor == 4) {
+                } else if (wybor == 3) {
                     System.out.println("Koniec programu");
                 } else {
                     System.out.println("Nieprawidłowa opcja!");
                 }
             } catch (Exception e) {
-                System.out.println("Błąd! Podaj liczbę od 1 do 4.");
+                System.out.println("Błąd! Podaj liczbę od 1 do 3.");
                 scanner.nextLine();
                 wybor = 0;
             }
-        } while (wybor != 4);
-    }
-    private void nowaRezerwacja(){
-        System.out.println("TODO");
+        } while (wybor != 3);
     }
     private void zarzadzajRezerwacjami(){
-        System.out.println("TODO");
+        MenuRezerwacji.uruchom();
     }
     private void zarzadzajPokojami(){
         menuPokojow.uruchom();

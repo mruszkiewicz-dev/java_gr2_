@@ -66,7 +66,7 @@ public class Hotel {
         return false;
     }
 
-    private Pokoj[] pobierzPokoje() {
+    public Pokoj[] pobierzPokoje() {
         int liczba = 0;
 
         for (int i = 0; i < pokoje.length; i++) {

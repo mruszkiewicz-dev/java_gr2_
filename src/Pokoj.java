@@ -35,8 +35,16 @@ public abstract class Pokoj implements Comparable<Pokoj> {
     public void setStatus(StatusPokoju status) {
         this.status = status;
     }
-    //metoda abstrakcyjna
+
     public abstract String getRodzaj();
+
+    public boolean czyDostepnyTechnicznie(){
+        if(status != StatusPokoju.AWARIA)
+            return true;
+        else{
+            return false;
+        }
+    }
 
     @Override
     public String toString() {
