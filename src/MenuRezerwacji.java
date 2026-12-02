@@ -1,4 +1,6 @@
 import java.util.Scanner;
+import java.time.DateTimeException;
+import java.time.LocalDate;
 
 public class MenuRezerwacji implements ObslugaMenu{
 
@@ -10,7 +12,7 @@ public class MenuRezerwacji implements ObslugaMenu{
         this.system = system;
     }
 
-    @override
+    @Override
     public void uruchom()
     {
         int wybor;
@@ -21,28 +23,36 @@ public class MenuRezerwacji implements ObslugaMenu{
                                 "1. Wyświetl wszystkie rezerwacje\n" +
                                 "2. Wyświetl szczegóły rezerwacji\n" +
                                 "3. Dodaj nową rezerwację\n" +
-                                "0. Powrót do menu głównego\n" +
-                                "Wybierz opcję:");
+                                "0. Powrót do menu głównego\n");
 
-                wybor = scanner.nextInt();
-
-                if (wybor == 1){
+                wybor = wczytajLiczbe("Wybierz opcje:",0,3);
+                if (wybor == 1) {
                     wyswietlWszystkieRezerwacje();
-                }
-                else if (wybor == 2) {
+                } else if (wybor == 2) {
                     wyswietlSzczegolyRezerwacji();
-                }
-                else if (wybor == 3) {
+                } else if (wybor == 3) {
                     dodajNowaRezerwacje();
+                } else if (wybor == 0) {
+                    System.out.println("Powrót do menu głównego");
                 }
-                else if (wybor == 0) {
-
-                }
-                else{
-                    System.out.println("Nieprawidlowa opcja!");
-                }
-
         } while (wybor != 0);
+    }
+
+    private int wczytajLiczbe(String komunikat, int min, int max) {
+        while (true) {
+            try {
+                System.out.print(komunikat);
+                int liczba = scanner.nextInt();
+                scanner.nextLine();
+                if(liczba >= min && liczba <=max){
+                    return liczba;
+                }
+                System.out.println("Nieprawidłowa opcja! Podaj liczbę od " + min + " do " + max + ".");
+            } catch (Exception e) {
+                System.out.println("Błąd! Podaj poprawną liczbę.");
+                scanner.nextLine();
+            }
+        }
     }
 
     private void wyswietlWszystkieRezerwacje(){
