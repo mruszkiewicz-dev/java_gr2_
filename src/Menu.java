@@ -6,7 +6,8 @@ public class Menu {
     private Scanner scanner = new Scanner(System.in);
     private Hotel system = new Hotel();
     private MenuPokojow menuPokojow = new MenuPokojow(scanner, system);
-
+    private SystemRezerwacji systemRezerwacji = new SystemRezerwacji(system);
+    private ObslugaMenu menuRezerwacji = new MenuRezerwacji(scanner, systemRezerwacji);
 
     public void uruchom() {
         do {

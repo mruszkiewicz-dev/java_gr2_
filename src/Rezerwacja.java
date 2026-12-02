@@ -1,3 +1,5 @@
+import java.time.LocalDate;
+
 public class Rezerwacja {
     private int id;
     private static int licznikId = 1;
@@ -5,8 +7,8 @@ public class Rezerwacja {
     private int liczbaOsob;
     private double cenaCalkowita;
 
-    private String dataOd;
-    private String dataDo;
+    private LocalDate dataOd;
+    private LocalDate dataDo;
 
     private Pokoj pokoj;
     private Gosc osoba;
@@ -14,7 +16,7 @@ public class Rezerwacja {
     private RodzajPlatnosci platnosc;
 
 
-    public Rezerwacja (int liczbaOsob, String dataOd, String dataDo, Pokoj pokoj, Gosc osoba, Pakiet pakiet, RodzajPlatnosci platnosc)
+    public Rezerwacja (int liczbaOsob, LocalDate dataOd, LocalDate dataDo, Pokoj pokoj, Gosc osoba, Pakiet pakiet, RodzajPlatnosci platnosc)
     {
         this.id = licznikId++;
         licznikRezerwacji++;
@@ -33,12 +35,23 @@ public class Rezerwacja {
     public static void zmniejszLicznikRezerwacji() {if (licznikRezerwacji > 0) licznikRezerwacji--;};
     public int getLiczbaOsob() {return liczbaOsob;}
     public double getCenaCalkowita() {return cenaCalkowita;}
-    public String getDataOd() {return dataOd;}
-    public String getDataDo() {return dataDo;}
+    public LocalDate getDataOd() {return dataOd;}
+    public LocalDate getDataDo() {return dataDo;}
     public Pokoj getPokoj() {return pokoj;}
     public Gosc getOsoba() {return osoba;}
     public Pakiet getPakiet() {return pakiet;}
     public RodzajPlatnosci getPlatnosc() {return platnosc;}
 
+    public static int obliczLiczbeNocy(LocalDate dataOd, LocalDate dataDo) {
+        int liczbaNocy = 0;
+        LocalDate aktualna = dataOd;
+
+        while (aktualna.isBefore(dataDo)) {
+            aktualna = aktualna.plusDays(1);
+            liczbaNocy++;
+        }
+
+        return liczbaNocy;
+    }
 }
 

@@ -1,13 +1,16 @@
 import java.util.Scanner;
 
-public class MenuRezerwacji {
+public class MenuRezerwacji implements ObslugaMenu{
 
     private Scanner scanner;
+    private SystemRezerwacji system;
 
-    public MenuRezerwacji() {
-        this.scanner = new Scanner(System.in);
+    public MenuRezerwacji(Scanner scanner, SystemRezerwacji system) {
+        this.scanner = scanner;
+        this.system = system;
     }
 
+    @override
     public void uruchom()
     {
         int wybor;
