@@ -2,15 +2,15 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="a64ee60a-aef7-4c6b-becd-3184941e3395" name="Changes" comment="add menu, pokoj and scanner meth">
-      <change afterPath="$PROJECT_DIR$/src/Hotel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HotelException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/MenuPokojow.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PokojCenaComparator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PokojPremium.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PokojStandard.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Gosc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Gosc.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Hotel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Hotel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Menu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Pokoj.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Pokoj.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MenuRezerwacji.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/MenuRezerwacji.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Rezerwacja.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Rezerwacja.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/RodzajPlatnosci.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SystemRezerwacji.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SystemRezerwacji.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,20 +52,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "Console"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;Console&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
