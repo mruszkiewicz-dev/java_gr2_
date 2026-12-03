@@ -12,7 +12,6 @@ abstract public class Gosc {
 
     public String getImie() {return imie;}
     public String getNazwisko() {return nazwisko;}
-    public String getTelefon() {return telefon;}
 
     public abstract double getZnizka();
 

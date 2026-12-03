@@ -1,14 +1,21 @@
 import java.util.Arrays;
 
 public class Hotel {
-
+    private String nazwa;
     private Pokoj[] pokoje = new Pokoj[50];
 
-    public Hotel() {
+    public Hotel(String nazwa) {
+        this.nazwa = nazwa;
+
         pokoje[0] = new PokojStandard(101, 2, 200);
         pokoje[1] = new PokojStandard(102, 3, 250);
         pokoje[2] = new PokojPremium(201, 2, 350, true);
         pokoje[3] = new PokojPremium(202, 4, 450, false);
+    }
+
+
+    public String getNazwa() {
+        return nazwa;
     }
 
     public String listaPokojow() {
@@ -51,7 +58,7 @@ public class Hotel {
         }
 
         for (int i = 0; i < pokoje.length; i++) {
-            if (pokoj.equals(pokoje[i])) {
+            if (pokoje[i] != null && pokoje[i].hashCode() == pokoj.hashCode() && pokoje[i].equals(pokoj)) {
                 return false;
             }
         }

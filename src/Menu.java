@@ -1,23 +1,32 @@
 import java.util.Scanner;
 
 public class Menu {
-    private int wybor;
 
-    private Scanner scanner = new Scanner(System.in);
-    private Hotel system = new Hotel();
-    private MenuPokojow menuPokojow = new MenuPokojow(scanner, system);
-    private SystemRezerwacji systemRezerwacji = new SystemRezerwacji(system);
-    private ObslugaMenu menuRezerwacji = new MenuRezerwacji(scanner, systemRezerwacji);
+private int wybor;
+private Scanner scanner;
+private Hotel system;
+private MenuPokojow menuPokojow;
+private SystemRezerwacji systemRezerwacji;
+private ObslugaMenu menuRezerwacji;
+
+public Menu(Scanner scanner, String nazwaHotelu) {
+    this.scanner = scanner;
+    this.system = new Hotel(nazwaHotelu);
+    this.menuPokojow = new MenuPokojow(scanner, system);
+    this.systemRezerwacji = new SystemRezerwacji(system);
+    this.menuRezerwacji = new MenuRezerwacji(scanner, systemRezerwacji);
+}
+
 
     public void uruchom() {
         do {
             try {
                 System.out.print(
-                        "=== SYSTEM REZERWACJI HOTELOWYCH ===\n" +
-                        "1. Zarządzanie rezerwacjami\n" +
-                        "2. Zarządzanie pokojami\n" +
-                        "0. Wyjście z programu\n" +
-                        "Wybierz opcję:");
+                    "=== SYSTEM REZERWACJI: " + system.getNazwa() + " ===\n" +
+                    "1. Zarządzanie rezerwacjami\n" +
+                    "2. Zarządzanie pokojami\n" +
+                    "0. Powrót do wyboru hotelu\n" +
+                    "Wybierz opcję:");
                 wybor = scanner.nextInt();
                 scanner.nextLine();
                 if (wybor == 1) {
