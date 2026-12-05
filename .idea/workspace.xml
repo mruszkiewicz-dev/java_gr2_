@@ -1,17 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="a64ee60a-aef7-4c6b-becd-3184941e3395" name="Changes" comment="add menu, pokoj and scanner meth">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Gosc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Gosc.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Hotel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Hotel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Menu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MenuRezerwacji.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/MenuRezerwacji.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Rezerwacja.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Rezerwacja.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/RodzajPlatnosci.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SystemRezerwacji.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SystemRezerwacji.java" afterDir="false" />
-    </list>
+    <list default="true" id="a64ee60a-aef7-4c6b-becd-3184941e3395" name="Changes" comment="v 1.0.0" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -100,7 +90,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="add menu, pokoj and scanner meth" />
-    <option name="LAST_COMMIT_MESSAGE" value="add menu, pokoj and scanner meth" />
+    <MESSAGE value="v 1.0.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="v 1.0.0" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
